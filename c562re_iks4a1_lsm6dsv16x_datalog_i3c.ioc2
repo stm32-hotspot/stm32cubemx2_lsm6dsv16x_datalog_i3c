@@ -571,7 +571,7 @@
     "useCustomInstallPaths": true,
     "customPackPaths": [
       {
-        "packName": "STMicroelectronics.basic_stdio.2.0.0",
+        "packName": "STMicroelectronics.basic_stdio.2.1.0",
         "folder": "utilities/basic_stdio"
       },
       {
@@ -595,7 +595,7 @@
         "folder": "misc/STMicroelectronics.lsm6dsv16x_hw-part.2.0.0"
       },
       {
-        "packName": "STMicroelectronics.lsm6dsv16x_part_drivers.1.1.0",
+        "packName": "STMicroelectronics.lsm6dsv16x_part_drivers.1.2.0",
         "folder": "part_drivers/lsm6dsv16x"
       },
       {
@@ -603,7 +603,7 @@
         "folder": "misc/STMicroelectronics.led_hw-part.2.5.0"
       },
       {
-        "packName": "STMicroelectronics.led_part_drivers.2.0.0",
+        "packName": "STMicroelectronics.led_part_drivers.2.2.0",
         "folder": "part_drivers/led"
       },
       {
@@ -2117,15 +2117,15 @@ solution:
   projects:
     - project: project/c562re_iks4a1_lsm6dsv16x_datalog_i3c.cproject.yml
   packs:
-    - pack: STMicroelectronics::basic_stdio@2.0.0
+    - pack: STMicroelectronics::basic_stdio@2.1.0
     - pack: STMicroelectronics::button_hw-part@2.1.0
     - pack: STMicroelectronics::CMSIS@6.3.0
     - pack: STMicroelectronics::crystal_hw-part@2.2.0
     - pack: STMicroelectronics::esd_hw-part@2.2.0
     - pack: STMicroelectronics::lsm6dsv16x_hw-part@2.0.0
-    - pack: STMicroelectronics::lsm6dsv16x_part_drivers@1.1.0
+    - pack: STMicroelectronics::lsm6dsv16x_part_drivers@1.2.0
     - pack: STMicroelectronics::led_hw-part@2.5.0
-    - pack: STMicroelectronics::led_part_drivers@2.0.0
+    - pack: STMicroelectronics::led_part_drivers@2.2.0
     - pack: STMicroelectronics::mcp2562fd_hw-part@2.1.0
     - pack: STMicroelectronics::nucleo-c562re_hw-board@2.1.0
     - pack: STMicroelectronics::st-link_hw-part@2.1.0
@@ -2347,7 +2347,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "b52973e8-d6d4-41de-a3a4-902cc5f29b4e",
-        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config",
+        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config",
         "label": "STM32CubeMX2 Config:Basic stdio",
         "expanded": true,
         "userAdded": true
@@ -2403,7 +2403,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "83601235-cf95-478a-858e-048a8a3f4b73",
-        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:Basic stdio:Core@1.0.0#interface",
+        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:Basic stdio:Core@1.1.0#interface",
         "label": "Basic stdio:Core",
         "expanded": true,
         "userAdded": false
@@ -2411,7 +2411,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "381623d7-e1e9-441f-95b6-9c7e1e4ede4c",
-        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.0.0#STM32 HAL UART",
+        "componentDescriptionId": "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.1.0#STM32 HAL UART",
         "label": "Basic stdio:UART",
         "expanded": true,
         "userAdded": false
@@ -2419,7 +2419,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
         "id": "3f08df28-35f5-4c9d-bd16-673278c58b64",
-        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.0.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.0.0#LED CFG Condition",
+        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.1.0#LED CFG Condition",
         "label": "STM32CubeMX2 Config:LED",
         "expanded": true,
         "userAdded": true
@@ -2427,7 +2427,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "7b300588-2b0a-40a7-9300-84bf2d890d8f",
-        "componentDescriptionId": "STMicroelectronics.lsm6dsv16x_part_drivers.1.1.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LSM6DSV16X@1.1.0#LSM6DSV16X CFG Condition",
+        "componentDescriptionId": "STMicroelectronics.lsm6dsv16x_part_drivers.1.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LSM6DSV16X@1.2.0#LSM6DSV16X CFG Condition",
         "label": "STM32CubeMX2 Config:LSM6DSV16X",
         "expanded": true,
         "userAdded": true
@@ -2435,7 +2435,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "8700936d-983d-4e8d-9900-bcff35b651d6",
-        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.0.0$STMicroelectronics::Board Part:LED:GPIO@1.0.0#HAL GPIO",
+        "componentDescriptionId": "STMicroelectronics.led_part_drivers.2.2.0$STMicroelectronics::Board Part:LED:GPIO@1.0.0#HAL GPIO",
         "label": "LED:GPIO",
         "expanded": true,
         "userAdded": false
@@ -2443,7 +2443,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "4ca257f1-7700-4d68-b512-cfcca30d74d6",
-        "componentDescriptionId": "STMicroelectronics.lsm6dsv16x_part_drivers.1.1.0$STMicroelectronics::Board Part:Sensor:LSM6DSV16X Core@1.1.0#LSM6DSV16X Core Condition",
+        "componentDescriptionId": "STMicroelectronics.lsm6dsv16x_part_drivers.1.2.0$STMicroelectronics::Board Part:Sensor:LSM6DSV16X Core@1.2.0#LSM6DSV16X Core Condition",
         "label": "Sensor:LSM6DSV16X Core",
         "expanded": true,
         "userAdded": false
@@ -2451,7 +2451,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "8d7d1b09-ccec-4201-91e9-7760b78a6f1e",
-        "componentDescriptionId": "STMicroelectronics.lsm6dsv16x_part_drivers.1.1.0$STMicroelectronics::Board Part:Sensor:LSM6DSV16X IO&I3C Polling@1.1.0#LSM6DSV16X IO I3C Polling Condition",
+        "componentDescriptionId": "STMicroelectronics.lsm6dsv16x_part_drivers.1.2.0$STMicroelectronics::Board Part:Sensor:LSM6DSV16X IO&I3C Polling@1.2.0#LSM6DSV16X IO I3C Polling Condition",
         "label": "Sensor:I3C Polling",
         "expanded": true,
         "userAdded": false
@@ -2459,7 +2459,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "8617ab50-9737-482e-bc19-8d01a9ef6486",
-        "componentDescriptionId": "STMicroelectronics.lsm6dsv16x_part_drivers.1.1.0$STMicroelectronics::Board Part:Sensor:LSM6DSV16X Reg@6.1.1",
+        "componentDescriptionId": "STMicroelectronics.lsm6dsv16x_part_drivers.1.2.0$STMicroelectronics::Board Part:Sensor:LSM6DSV16X Reg@6.1.1",
         "label": "Sensor:LSM6DSV16X Reg",
         "expanded": true,
         "userAdded": false
@@ -3756,7 +3756,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.basic_stdio.2.0.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config": [
+      "STMicroelectronics.basic_stdio.2.1.0$STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0#Basic stdio Config": [
         {
           "index": 10,
           "instanceId": "6250235f-9cd2-4606-87c0-f388906a2512",
@@ -3779,7 +3779,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.led_part_drivers.2.0.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.0.0#LED CFG Condition": [
+      "STMicroelectronics.led_part_drivers.2.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.1.0#LED CFG Condition": [
         {
           "index": 11,
           "instanceId": "6a5cb49d-ac83-4596-8cd9-bf2f71a3142d",
@@ -3806,7 +3806,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.lsm6dsv16x_part_drivers.1.1.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LSM6DSV16X@1.1.0#LSM6DSV16X CFG Condition": [
+      "STMicroelectronics.lsm6dsv16x_part_drivers.1.2.0$STMicroelectronics::Board Part:STM32CubeMX2 Config:LSM6DSV16X@1.2.0#LSM6DSV16X CFG Condition": [
         {
           "index": 12,
           "instanceId": "9f4f13f2-1c07-4ddc-906d-9c92115b3e61",
@@ -4176,11 +4176,11 @@ project:
   components:
     - component: STMicroelectronics::Application:stm32cubemx2_templates&no os@2.1.0
     - component: STMicroelectronics::Board Part:LED:GPIO@1.0.0
-    - component: STMicroelectronics::Board Part:Sensor:LSM6DSV16X Core@1.1.0
-    - component: STMicroelectronics::Board Part:Sensor:LSM6DSV16X IO&I3C Polling@1.1.0
+    - component: STMicroelectronics::Board Part:Sensor:LSM6DSV16X Core@1.2.0
+    - component: STMicroelectronics::Board Part:Sensor:LSM6DSV16X IO&I3C Polling@1.2.0
     - component: STMicroelectronics::Board Part:Sensor:LSM6DSV16X Reg@6.1.1
-    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LSM6DSV16X@1.1.0
-    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.0.0
+    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LSM6DSV16X@1.2.0
+    - component: STMicroelectronics::Board Part:STM32CubeMX2 Config:LED@1.1.0
     - component: STMicroelectronics::CMSIS:CORE@6.2.0
     - component: STMicroelectronics::Device:Startup@2.1.0
     - component: STMicroelectronics::Device:STM32 HAL:Core@2.0.0
@@ -4220,8 +4220,8 @@ project:
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:System@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0
-    - component: STMicroelectronics::Utility:Basic stdio:Core@1.0.0
-    - component: STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.0.0
+    - component: STMicroelectronics::Utility:Basic stdio:Core@1.1.0
+    - component: STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.1.0
     - component: STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0
     - component: STMicroelectronics::Utility:STM32CubeMX2 Config:syscalls@1.0.0
     - component: STMicroelectronics::Utility:syscalls&Standalone syscalls@1.0.0
@@ -4244,4 +4244,4 @@ project:
 ["Project Description"]
 workingAreaId = "b1dc2f01-5141-422d-8860-decc94dfc4ca"
 version = "1"
-mx2Version = "1.1.0"
+mx2Version = "1.2.0"
